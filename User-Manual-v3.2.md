@@ -1,10 +1,10 @@
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
----|   USER MANUAL (v3.2)   |---
--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+### -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+### ---|   USER MANUAL (v3.2)   |---
+### -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
---- PLAYER COMMANDS ---
+### --- PLAYER COMMANDS ---
 
-1. /register
+# 1. /register
 
 Command: /register [password] [password] [captcha]
 
