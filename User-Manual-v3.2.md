@@ -1,7 +1,3 @@
-# -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-# ---|   USER MANUAL (v3.2)   |---
-# -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-
 ## --- PLAYER COMMANDS ---
 
 ### 1. /register
@@ -12,13 +8,17 @@ Description: Registers a new account.
 
 Note: If Captcha is enabled, you must type the code displayed in chat.
 
-2. /login
-   Command: /login <password>
-   Description: Logs you into the server.
+### 2. /login
 
-3. /changepass
-   Command: /changepass <old password> <new password> <new password>
-   Description: Changes your current password.
+Command: /login [password]
+
+Description: Logs you into the server.
+
+### 3. /changepass
+
+Command: `/changepass <old password> <new password> <new password>`
+
+Description: Changes your current password.
 
 4. /premium
    Command: /premium
