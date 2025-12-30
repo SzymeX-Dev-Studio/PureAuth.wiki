@@ -46,47 +46,67 @@ your password every time you join.
    Description: Displays the list of administrative commands.
 
 7. /pureauth unlock
-   Command: /pureauth unlock <player>
+
+   Command: `/pureauth unlock <player>`
    Description: Unblocks an account that was locked due to brute-force protection.
-   Note: This command resets the player's failed attempt counter.
+
+   _Note: This command resets the player's failed attempt counter._
 
 8. /pureauth forcelogin
-   Command: /pureauth forcelogin <player>
+
+   Command: `/pureauth forcelogin <player>`
+
    Description: Forcefully logs in an online player, bypassing password and lock checks.
    (Logs to Discord).
 
 9. /pureauth setpassword
-    Command: /pureauth setpassword <player> <new password>
+
+    Command: `/pureauth setpassword <player> <new password>`
+
     Description: Changes a player's password without needing the old one.
     (Logs to Discord).
 
 10. /pureauth unregister
-    Command: /pureauth unregister <player>
+
+    Command: `/pureauth unregister <player>`
+
     Description: Deletes a player's account from the database.
     (Logs to Discord).
 
 11. /pureauth register
-    Command: /pureauth register <player> <password>
+
+    Command: `/pureauth register <player> <password>`
+
     Description: Manually registers an account for a player.
 
 12. /pureauth info
-    Command: /pureauth info <player>
+
+    Command: `/pureauth info <player>`
+
     Description: Displays account details: Registration IP, Last Login, Premium Status, Lock Status.
 
 13. /pureauth accounts
-    Command: /pureauth accounts <IP>
+
+    Command: `/pureauth accounts <IP>`
+
     Description: Lists all usernames registered to a specific IP address.
 
 14. /pureauth location
-    Command: /pureauth location <login|register>
+
+    Command: `/pureauth location <login|register>`
+
     Description: Sets the global teleport spawn points for unauthenticated players.
 
 15. /pureauth reload
-    Command: /pureauth reload
+
+    Command: `/pureauth reload`
+
     Description: Reloads the configuration file and language settings.
 
 16. /pureauth stats
-    Command: /pureauth stats
+
+    Command: `/pureauth stats`
+
     Description: [CONSOLE ONLY] Displays a technical report of the plugin status
     and active security settings.
 
