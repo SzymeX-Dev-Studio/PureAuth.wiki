@@ -39,71 +39,71 @@ your password every time you join.
 
 ## --- ADMIN COMMANDS (Permission: pureauth.admin) ---
 
-6. /pureauth
+### 6. /pureauth
 
    Command: `/pureauth`
 
    Description: Displays the list of administrative commands.
 
-7. /pureauth unlock
+### 7. /pureauth unlock
 
    Command: `/pureauth unlock <player>`
    Description: Unblocks an account that was locked due to brute-force protection.
 
    _Note: This command resets the player's failed attempt counter._
 
-8. /pureauth forcelogin
+### 8. /pureauth forcelogin
 
    Command: `/pureauth forcelogin <player>`
 
    Description: Forcefully logs in an online player, bypassing password and lock checks.
    (Logs to Discord).
 
-9. /pureauth setpassword
+### 9. /pureauth setpassword
 
     Command: `/pureauth setpassword <player> <new password>`
 
     Description: Changes a player's password without needing the old one.
     (Logs to Discord).
 
-10. /pureauth unregister
+### 10. /pureauth unregister
 
     Command: `/pureauth unregister <player>`
 
     Description: Deletes a player's account from the database.
     (Logs to Discord).
 
-11. /pureauth register
+### 11. /pureauth register
 
     Command: `/pureauth register <player> <password>`
 
     Description: Manually registers an account for a player.
 
-12. /pureauth info
+### 12. /pureauth info
 
     Command: `/pureauth info <player>`
 
     Description: Displays account details: Registration IP, Last Login, Premium Status, Lock Status.
 
-13. /pureauth accounts
+### 13. /pureauth accounts
 
     Command: `/pureauth accounts <IP>`
 
     Description: Lists all usernames registered to a specific IP address.
 
-14. /pureauth location
+### 14. /pureauth location
 
     Command: `/pureauth location <login|register>`
 
     Description: Sets the global teleport spawn points for unauthenticated players.
 
-15. /pureauth reload
+### 15. /pureauth reload
 
     Command: `/pureauth reload`
 
     Description: Reloads the configuration file and language settings.
 
-16. /pureauth stats
+### 16. /pureauth stats
 
     Command: `/pureauth stats`
 
