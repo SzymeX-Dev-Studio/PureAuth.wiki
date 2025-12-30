@@ -2,15 +2,15 @@
 
 ### 1. /register
 
-Command: /register [password] [password] [captcha]
+Command: `/register <password> <password> <captcha>`
 
 Description: Registers a new account.
 
-Note: If Captcha is enabled, you must type the code displayed in chat.
+_Note: If Captcha is enabled, you must type the code displayed in chat._
 
 ### 2. /login
 
-Command: /login [password]
+Command: `/login <password>`
 
 Description: Logs you into the server.
 
@@ -20,21 +20,29 @@ Command: `/changepass <old password> <new password> <new password>`
 
 Description: Changes your current password.
 
-4. /premium
-   Command: /premium
-   Description: Enables Auto-Login for Premium Minecraft accounts.
-   How it works: The plugin verifies your account with Mojang and saves your IP.
-   Future logins from this IP will skip the password check.
+### 4. /premium
 
-5. /cracked
-   Command: /cracked
-   Description: Disables Premium Auto-Login. You will be required to enter
-   your password every time you join.
+Command: `/premium`
 
---- ADMIN COMMANDS (Permission: pureauth.admin) ---
+Description: Enables Auto-Login for Premium Minecraft accounts.
+
+**How it works: The plugin verifies your account with Mojang and saves your IP.**
+
+**Future logins from this IP will skip the password check.**
+
+### 5. /cracked
+
+Command: `/cracked`
+
+Description: Disables Premium Auto-Login. You will be required to enter
+your password every time you join.
+
+## --- ADMIN COMMANDS (Permission: pureauth.admin) ---
 
 6. /pureauth
-   Command: /pureauth
+
+   Command: `/pureauth`
+
    Description: Displays the list of administrative commands.
 
 7. /pureauth unlock
