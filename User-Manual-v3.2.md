@@ -5,9 +5,9 @@
 --- PLAYER COMMANDS ---
 
 1. /register
-   Command: /register [password] [password] [captcha]
-   Description: Registers a new account.
-   Note: If Captcha is enabled, you must type the code displayed in chat.
+Command: /register [password] [password] [captcha]
+Description: Registers a new account.
+Note: If Captcha is enabled, you must type the code displayed in chat.
 
 2. /login
    Command: /login <password>
