@@ -5,6 +5,7 @@
 --- PLAYER COMMANDS ---
 
 1. /register
+
 Command: /register [password] [password] [captcha]
 
 Description: Registers a new account.
