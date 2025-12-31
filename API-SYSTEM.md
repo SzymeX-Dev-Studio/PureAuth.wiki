@@ -7,6 +7,6 @@ Identifier: pureauth
 
 Placeholder                  Description                                      Output
 
-%pureauth_logged%            Checks if the player is currently logged in.     true or false
+Placeholder: `%pureauth_logged%` Description: `Checks if the player is currently logged in. ` Output:`true or false`
 
-%pureauth_has_2fa%           Checks if the player has 2FA enabled.            true or false
+Placeholder: `%pureauth_has_2fa%` Description: `Checks if the player has 2FA enabled.` Output:`true or false`
