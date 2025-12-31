@@ -3,9 +3,9 @@
 This allows other plugins (like Scoreboards, Tablists, Chat plugins) to display PureAuth data.
 
 Requirements: PlaceholderAPI installed.
+
 Identifier: pureauth
 
-Placeholder                  Description                                      Output
 
 Placeholder: `%pureauth_logged%` Description: `Checks if the player is currently logged in. ` Output:`true or false`
 
