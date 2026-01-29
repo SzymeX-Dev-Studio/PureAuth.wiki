@@ -64,7 +64,7 @@ Command: `/pureauth unlock <player>`
 
 Description: Unblocks an account that was locked due to brute-force attempts.
 
-Permission: pureauth.admin.unlock
+`Permission: pureauth.admin.unlock`
 
 **Effect: Kicks the player to reset their login state.**
 
@@ -74,7 +74,7 @@ Command: `/pureauth unregister <player>`
 
 Description: COMPLETELY wipes a player data (Password, 2FA, Premium data).
 
-Permission: pureauth.admin.unregister
+`Permission: pureauth.admin.unregister`
 
 **Note: Kicks the player immediately.**
 
@@ -84,7 +84,7 @@ Command: `/pureauth register <player> <password>`
 
 Description: Manually registers an account for a player.
 
-Permission: pureauth.admin.register
+`Permission: pureauth.admin.register`
 
 ### 12. /pureauth forcelogin
 
@@ -92,7 +92,7 @@ Command: `/pureauth forcelogin <player>`
 
 Description: Forces an online player to be logged in (Bypasses password/2FA).
 
-Permission: pureauth.admin.forcelogin
+`Permission: pureauth.admin.forcelogin`
 
 ### 13. /pureauth setpassword
 
@@ -100,7 +100,7 @@ Command: `/pureauth setpassword <player> <password>`
 
 Description: Force-changes a player's password.
 
-Permission: pureauth.admin.setpassword
+`Permission: pureauth.admin.setpassword`
 
 ### 14. /pureauth info
 
@@ -108,7 +108,7 @@ Command: `/pureauth info <player>`
 
 Description: Displays detailed info: IP, Premium Status, 2FA Status, Lock Status.
 
-Permission: pureauth.admin.info
+`Permission: pureauth.admin.info`
 
 ### 15. /pureauth accounts
 
@@ -116,7 +116,7 @@ Command: `/pureauth accounts <IP>`
 
 Description: Lists all usernames registered to a specific IP address.
 
-Permission: pureauth.admin.accounts
+`Permission: pureauth.admin.accounts`
 
 ### 16. /pureauth location
 
@@ -124,7 +124,7 @@ Command: `/pureauth location <login|register>`
 
 Description: Sets the teleport spawn points.
 
-Permission: pureauth.admin.location
+`Permission: pureauth.admin.location`
 
 ### 17. /pureauth reload
 
@@ -132,7 +132,7 @@ Command: `/pureauth reload`
 
 Description: Reloads configuration and messages.
 
-Permission: pureauth.admin.reload
+`Permission: pureauth.admin.reload`
 
 ### 18. /pureauth stats
 
@@ -140,7 +140,7 @@ Command: `/pureauth stats`
 
 Description: [CONSOLE ONLY] Shows database status, backup intervals, and security settings.
 
-Permission: pureauth.admin.stats
+`Permission: pureauth.admin.stats`
 
 --- SYSTEM FEATURES ---
 
