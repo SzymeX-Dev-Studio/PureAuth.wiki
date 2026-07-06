@@ -31,10 +31,10 @@ pureauth-paper-6.0.0.jar
 PureAuth 6.0.0 requires:
 
 ```text
-Java 21
+Java 25
 ```
 
-The plugin is compiled for Java 21.
+The plugin is compiled for Java 21 but it requires Java 25 to be installed!
 
 ### Minecraft / API
 
