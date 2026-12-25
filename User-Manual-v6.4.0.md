@@ -59,6 +59,7 @@ The main changes in v6.4.0 are:
 | Component | Requirement / purpose |
 |---|---|
 | Backend | Paper 26.2.x or 26.3; check compatibility with your specific Purpur build |
+| LuckPerms Bukkit | **Required on every Paper backend** before starting PureAuth. The proxy modules have no LuckPerms requirement. |
 | Server JVM | At least Java 25 and compatibility with the requirements of the specific server/proxy build |
 | BungeeCord | A current official build supporting clients of the target Minecraft version, 26.2.x / 26.3 |
 | Velocity | **4.2.0 or a newer compatible release** for 26.2.x and 26.3 networks; do not use 3.5.1 for 26.3 clients |
@@ -78,11 +79,12 @@ Install one matching module on each proxy. A proxy JAR does not replace the Pape
 
 1. Stop the server and back up existing data.
 2. Put the Paper JAR in `plugins/`. Remove the previous PureAuth JAR from that directory so two versions cannot load together.
-3. Set `online-mode=false` in `server.properties`.
-4. Start the server to generate `plugins/PureAuth/config.yml` and `plugins/PureAuth/Messages/`.
-5. Stop it, adjust the settings and start it again.
-6. Check the console: the module should start without database, configuration or security errors.
-7. Set waiting locations with `/pureauth location login` and `/pureauth location register` while standing at the desired positions.
+3. Install LuckPerms Bukkit in the same `plugins/` directory before the first start. Without LuckPerms and its API, PureAuth blocks logins even if Security Guard is disabled.
+4. Set `online-mode=false` in `server.properties`.
+5. Start the server to generate `plugins/PureAuth/config.yml` and `plugins/PureAuth/Messages/`.
+6. Stop it, adjust the settings and start it again.
+7. Check the console: the module should start without database, configuration or security errors.
+8. Set waiting locations with `/pureauth location login` and `/pureauth location register` while standing at the desired positions.
 
 The following settings are normally sufficient (the language selector can be `PL` or `EN`):
 
@@ -1298,6 +1300,43 @@ These defaults apply to a fresh installation in the selected language. Your cust
 | `admin_reload_failed` | &amp;cConfiguration or message reload failed. Check YAML syntax and the console; previous valid messages remain active. | — |
 | `authentication_wait` | &amp;ePlease wait for your previous request to finish, then try again. | — |
 | `authentication_busy` | &amp;cAuthentication is busy. Please reconnect shortly. | — |
+| `sg_brand` | &amp;#55DFFF&amp;l✦ PureAuth &amp;8┃ &amp;#B58CFF&amp;lSecurity Guard ✦ | — |
+| `sg_started` | &amp;#FFCE73Verification started. Reason: &amp;f%reason%. | `%reason%` |
+| `sg_check_ip` | &amp;#73DFFFStep 1/3 — checking IP history. | — |
+| `sg_ip_trusted` | &amp;#78F0ACStep 1/3 complete: IP unchanged for at least 7 days. Next step in 2 seconds. | — |
+| `sg_ip_prompt` | &amp;#FFCE73Step 1/3 — new or untrusted IP. Use /pa sg verify &lt;password&gt; &lt;2FA code&gt;. | — |
+| `sg_ip_ok` | &amp;#78F0ACStep 1/3 complete: password and 2FA verified. Next step in 2 seconds. | — |
+| `sg_check_premium` | &amp;#73DFFFStep 2/3 — checking Premium and connection authentication. | — |
+| `sg_premium_ok` | &amp;#78F0ACStep 2/3 complete: Premium verified. Next step in 2 seconds. | — |
+| `sg_final_prompt` | &amp;#FFCE73Step 3/3 — use /pa sg verify &lt;NEW 2FA code&gt;. Wait for your authenticator to show a new code if needed. | — |
+| `sg_final_ok` | &amp;#78F0ACStep 3/3 complete: 2FA verified. Granting authorization in 2 seconds. | — |
+| `sg_success` | &amp;#78F0ACVerification complete. Repeat your command. High-risk authorization lasts 5 minutes, until disconnect or a security change. | — |
+| `sg_success_operation` | &amp;#78F0ACVerification complete. Repeat the exact same command within 30 seconds. This operation approval is single-use. | — |
+| `sg_no_challenge` | &amp;#FFCE73No Security Guard verification is active. | — |
+| `sg_failure` | &amp;#FF6D8AVerification failed (%attempts%/3). Reason: %failure%. Your next administrative command starts verification again. | `%attempts%`, `%failure%` |
+| `sg_error` | &amp;#FF6D8ASecurity Guard could not confirm account security. Operation denied. Contact an administrator. | — |
+| `sg_blocked` | &amp;#FF6D8A&amp;lPureAuth — Security Guard<br>&amp;cAccount login blocked after 3 failed verifications.<br>&amp;7Last attempt reason: &amp;f%reason%<br>&amp;7Only the server console can unlock this account. | `%reason%` |
+| `sg_unlock_ok` | Security Guard: account unlocked. The next administrative command requires full verification. | — |
+| `sg_unlock_missing` | Security Guard: account not found in Guard records. | — |
+| `sg_reason_inactive` | account inactive for at least 72 hours | — |
+| `sg_reason_burst` | more than 5 high-risk commands in less than one minute | — |
+| `sg_reason_operation` | reload, stop, restart or a command without safe permission metadata | — |
+| `sg_reason_retry` | previous verification unfinished or account unlocked | — |
+| `sg_fail_premium` | missing Premium status or a Mojang-authenticated connection | — |
+| `sg_fail_no_2fa` | 2FA is disabled; configure /2fa setup before retrying | — |
+| `sg_fail_credentials` | incorrect password, 2FA code, or 2FA is disabled | — |
+| `sg_fail_replay` | this 2FA code has already been used; a new code is required | — |
+| `sg_fail_changed` | account security changed or the authenticated session ended | — |
+| `sg_fail_disconnect` | disconnected during verification | — |
+| `sg_fail_timeout` | the 2-minute verification deadline expired | — |
+| `sg_reason_pureauth_reload` | attempt to reload the PureAuth plugin | — |
+| `sg_reason_reload` | attempt to reload the server or plugins | — |
+| `sg_reason_stop` | attempt to stop the server | — |
+| `sg_reason_restart` | attempt to restart the server | — |
+| `sg_reason_command_metadata` | attempt to run a YAML alias or a command without unambiguous permission metadata | — |
+| `sg_offline_prompt` | &amp;eOffline connection. Use /pa sg verify &lt;password&gt; &lt;2FA code&gt;. | — |
+| `sg_fail_premium_profile_missing` | &amp;eNo Minecraft profile was found for this name in Mojang. | — |
+| `sg_premium_unavailable` | &amp;eMojang is unavailable. The command was held. Try again later. | — |
 
 ### BungeeCord and Velocity
 
